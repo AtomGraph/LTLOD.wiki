@@ -5,7 +5,7 @@
 <table>
   <thead>
     <tr>
-      <th>Duomenys</th>
+      <th>Tipas</th>
       <th>Objekto URI template</th>
       <th>Puslapio URI template</th>
       <th>Pavyzdys</th>
