@@ -78,7 +78,7 @@
 	dct:title "Lietuvos Respublikos Vyriausybė"@lt, "Government of Lithuania"@en ;
 	foaf:homepage &lt;http://vyriausybe.lt&gt; ;
 	foaf:isPrimaryTopicOf &lt;organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97&gt; ;
-	owl:sameAs &lt;http://dbpedia.org/page/Government_of_Lithuania&gt; .
+	owl:sameAs &lt;http://dbpedia.org/resource/Government_of_Lithuania&gt; .
 
 &lt;organizations/Lietuvos%20Respublikos%20Seimas#this&gt; a org:FormalOrganization ;
 	dct:title "Lietuvos Respublikos Seimas"@lt, "Seimas of the Republic of Lithuania"@en ;
