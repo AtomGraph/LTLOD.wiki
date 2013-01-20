@@ -83,7 +83,7 @@
 &lt;organizations/Lietuvos%20Respublikos%20Seimas#this&gt; a org:FormalOrganization ;
 	dct:title "Lietuvos Respublikos Seimas"@lt, "Seimas of the Republic of Lithuania"@en ;
 	org:identifier "188605295"^^xsd:string ;
-	org:hasRegisteredSite <site/44%2F132016#this> ;
+	org:hasRegisteredSite &lt;site/44%2F132016#this&gt; ;
 	foaf:homepage &lt;http://www.lrs.lt&gt; ;
 	foaf:isPrimaryTopicOf &lt;organizations/Lietuvos%20Respublikos%20Seimas&gt; ;
 	owl:sameAs &lt;http://dbpedia.org/resource/Seimas&gt; .
