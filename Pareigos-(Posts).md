@@ -27,13 +27,6 @@
       <td></td>
     </tr>
     <tr>
-      <td>Priklauso klasifikacijai</td>
-      <td>In concept scheme</td>
-      <td><a href="http://www.w3.org/TR/skos-reference/#inScheme">skos:inScheme</a></td>
-      <td>URI</td>
-      <td><a href="http://www.w3.org/TR/skos-reference/#ConceptScheme">skos:ConceptScheme</a></td>
-    </tr>
-    <tr>
       <td>Pareigos organizacijoje</td>
       <td>Post in</td>
       <td><a href="http://www.w3.org/TR/vocab-org/#org:postIn">org:postIn</a></td>
@@ -75,7 +68,6 @@
 
 <pre><code>&lt;posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this&gt; a org:Post ;
 	dct:title "Lietuvos Respublikos Ministras Pirmininkas"@lt , "Prime Minister of Lithuania"@en ;
-	dct:identifier "505"^^xsd:string ;
 	org:postIn &lt;organization/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this&gt; ;
 	org:role [ org:roleProperty org:headOf ] ;
 	foaf:homepage &lt;http://ministraspirmininkas.lt&gt; ;
