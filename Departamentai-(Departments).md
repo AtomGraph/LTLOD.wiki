@@ -58,7 +58,7 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;units/LR%20Seimo%20Teis%C4%97s%20departamentas#this&gt; a org:OrganizationalUnit ;
+<pre><code>&lt;org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this&gt; a org:OrganizationalUnit ;
 	dct:title "Lietuvos Respublikos Seimo Teisės departamentas"@lt, "Legal department of the Seimas of the Republic of Lithuania"@en ;
 	org:unitOf &lt;organization/Lietuvos%20Respublikos%20Seimas#this&gt; ;
 	foaf:homepage &lt;http://www3.lrs.lt/pls/inter/w5_show?p_r=3997&p_k=1&p_a=6&p_pad_id=16&p_kade_id=7&gt; ,
