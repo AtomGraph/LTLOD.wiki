@@ -28,7 +28,7 @@
     </tr>
     <tr>
       <td>Juridinio asmens kodas</td>
-      <td>Identified</td>
+      <td>Identifier</td>
       <td><a href="http://www.w3.org/TR/vocab-org/#org:identifier">org:identifier</a></td>
       <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</a></td>
       <td></td>
