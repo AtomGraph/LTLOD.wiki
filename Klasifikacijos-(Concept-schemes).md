@@ -125,13 +125,18 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this&gt;
+<pre><code>&lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this&gt; a skos:ConceptScheme ;
 	dct:title "Turto deklaravimo pareigybių (priežasčių) sąrašas"@lt ;
 	foaf:homepage &lt;http://nauja.vmi.lt/cms/web/kmdb/1.5.2.4/-/asset_publisher/0OhS/content/1000118226/10174&gt; ;
-	foaf:isPrimaryTopicOf &lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as&gt; ;
+	foaf:isPrimaryTopicOf &lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as&gt; .
 
-&lt;concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this&gt;
+&lt;concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this&gt; a skos:Concept ;
 	skos:prefLabel "Lietuvos Respublikos Ministras Pirmininkas ir ministrai, viceministrai, ministerijų kancleriai"@lt ;
 	skos:inScheme &lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this&gt; ;
 	skos:topConceptOf &lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this&gt; ;
-	dct:identifier "505"^^xsd:string .</pre></code>
+	dct:identifier "505"^^xsd:string .
+
+&lt;posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this&gt; a skos:Concept ;
+	skos:prefLabel "Lietuvos Respublikos Ministras Pirmininkas"@lt , "Prime Minister of Lithuania"@en ;
+	skos:inScheme &lt;concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this&gt; ;
+	skos:broader &lt;concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this&gt; .</pre></code>
