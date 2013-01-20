@@ -15,8 +15,7 @@
       <td>Tipas</td>
       <td>Type</td>
       <td><a href="http://www.w3.org/TR/rdf-schema/#ch_type">rdf:type</a></td>
-      <td><a href="http://www.w3.org/TR/vocab-org/#org:Post">org:Post</a><br/>
-        <a href="http://www.w3.org/TR/skos-reference/#Concept">skos:Concept</a></td>
+      <td><a href="http://www.w3.org/TR/vocab-org/#org:Post">org:Post</a></td>
       <td></td>
     </tr>
     <tr>
