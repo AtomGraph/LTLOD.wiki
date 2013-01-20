@@ -7,7 +7,7 @@
       <th>Savybė (EN)</th>
       <th>Property</th>
       <th>Object type</th>
-      <th>URI type</th>
+      <th>Object URI type</th>
     </tr>
   </thead>
   <tbody>
