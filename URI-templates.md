@@ -59,6 +59,7 @@
 
 ## Nuorodos
 
+* [Cool URIs for the Semantic Web](http://www.w3.org/TR/cooluris/)
 * [Creating URIs](http://data.gov.uk/resources/uris)
 * [Designing URI Sets for 
 the UK Public Sector](http://www.cabinetoffice.gov.uk/sites/default/files/resources/designing-URI-sets-uk-public-sector.pdf)
