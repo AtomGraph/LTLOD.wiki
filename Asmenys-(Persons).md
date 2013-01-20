@@ -1,3 +1,5 @@
+h1. Savybės
+
 <table>
   <thead>
     <tr>
@@ -81,6 +83,8 @@
     </tr>
   </tbody>
 </table>
+
+h1. Pavyzdys (Turtle)
 
 <pre><code>&lt;persons/Algirdas%20Butkevi%C4%8Dius#this&gt; a foaf:Person ;
 	foaf:givenName "Algirdas" ;
