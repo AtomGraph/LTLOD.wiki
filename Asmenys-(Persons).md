@@ -1,4 +1,6 @@
-h1. Savybės
+
+# Savybės
+
 
 <table>
   <thead>
@@ -84,7 +86,7 @@ h1. Savybės
   </tbody>
 </table>
 
-h1. Pavyzdys (Turtle)
+# Pavyzdys (Turtle)
 
 <pre><code>&lt;persons/Algirdas%20Butkevi%C4%8Dius#this&gt; a foaf:Person ;
 	foaf:givenName "Algirdas" ;
