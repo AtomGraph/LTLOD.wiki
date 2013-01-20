@@ -1,12 +1,12 @@
 ## LTLOD URI dizainas
 
-* [URI templates](URI-templates)
+* [URI templates](wiki/URI-templates)
 
 ## LTLOD duomenų aprašymas RDF
 
-* [Asmenys (Persons)](Asmenys-%28Persons%29)
-* [Būstinės (Sites)](B%C5%ABstin%C4%97s-%28Sites%29)
-* [Departamentai (Organizational units)](Departamentai-%28Organizational-units%29)
-* [Klasifikacijos (Concept schemes)](Klasifikacijos-%28Concept-schemes%29)
-* [Organizacijos (Organizations)](Organizacijos-%28Organizations%29)
-* [Pareigos (Posts)](Pareigos-%28Posts%29)
+* [Asmenys (Persons)](wiki/Asmenys-%28Persons%29)
+* [Būstinės (Sites)](wiki/B%C5%ABstin%C4%97s-%28Sites%29)
+* [Departamentai (Organizational units)](wiki/Departamentai-%28Organizational-units%29)
+* [Klasifikacijos (Concept schemes)](wiki/Klasifikacijos-%28Concept-schemes%29)
+* [Organizacijos (Organizations)](wiki/Organizacijos-%28Organizations%29)
+* [Pareigos (Posts)](wiki/Pareigos-%28Posts%29)
