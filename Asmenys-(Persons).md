@@ -6,7 +6,7 @@
       <th>Savybė (LT)</th>
       <th>Savybė (EN)</th>
       <th>Property</th>
-      <th>Datatype</th>
+      <th>Object type</th>
       <th>URI type</th>
     </tr>
   </thead>
