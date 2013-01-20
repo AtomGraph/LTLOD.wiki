@@ -12,6 +12,8 @@
 * [Organizacijos (Organizations)](wiki/Organizacijos-%28Organizations%29)
 * [Pareigos (Posts)](wiki/Pareigos-%28Posts%29)
 
-## Pavyzdžiai
+## Duomenys
 
-* [Turtle sintaksė](blob/master/datasets/LTLOD%20examples.ttl)
+* [LTLOD pavyzdžiai (Turtle)](blob/master/datasets/LTLOD%20examples.ttl)
+* [LTLOD ontologija (Turtle)](blob/master/src/main/resources/lt/linkeddata/vocabulary/ltlod.ttl)
+* [Kiti](tree/master/datasets)
