@@ -1,10 +1,10 @@
 <table>
   <thead>
     <tr>
-      <td>Savybė (LT)</td>
-      <td>Savybė (EN)</td>
-      <td>Ontologijos savybė</td>
-      <td>Reikšmės tipas</td>
+      <th>Savybė (LT)</th>
+      <th>Savybė (EN)</th>
+      <th>Ontologijos savybė</th>
+      <th>Reikšmės tipas</th>
     </tr>
   </thead>
   <tbody>
