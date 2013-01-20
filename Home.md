@@ -11,3 +11,7 @@
 * [Narystė (Membership)](wiki/Naryst%C4%97-%28Membership%29)
 * [Organizacijos (Organizations)](wiki/Organizacijos-%28Organizations%29)
 * [Pareigos (Posts)](wiki/Pareigos-%28Posts%29)
+
+## Pavyzdžiai
+
+* [Turtle sintaksė](blob/master/datasets/LTLOD%20examples.ttl)
