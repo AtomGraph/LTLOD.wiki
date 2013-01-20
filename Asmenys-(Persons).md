@@ -81,3 +81,14 @@
     </tr>
   </tbody>
 </table>
+
+<pre><code>&lt;persons/Algirdas%20Butkevi%C4%8Dius#this&gt; a foaf:Person ;
+	foaf:givenName "Algirdas" ;
+	foaf:familyName "Butkevičius" ;
+	dbpedia-owl:birthDate "1958-11-19"^^xsd:date ;
+	dbpedia-owl:birthPlace &lt;http://dbpedia.org/resource/Radvili%C5%A1kis_district_municipality&gt; ;
+	foaf:img &lt;http://www.algirdasbutkevicius.lt/images/biografija_00.jpg&gt; ;
+	org:holds &lt;posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this&gt; ;
+	foaf:homepage &lt;http://www.algirdasbutkevicius.lt&gt; ;
+	foaf:isPrimaryTopicOf &lt;persons/Algirdas%20Butkevi%C4%8Dius&gt; ;
+	owl:sameAs &lt;http://dbpedia.org/resource/Algirdas_Butkevi%C4%8Dius&gt; .</pre></code>
