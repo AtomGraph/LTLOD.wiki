@@ -37,10 +37,22 @@
       <td><a href="http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
     </tr>
     <tr>
-      <td>Pareigos</td>
+      <td><a href="Pareigos-%28Posts%29">Pareigos</a></td>
       <td>/posts/{title}#this</td>
       <td>/posts/{title}</td>
       <td><a href="http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
+    </tr>
+    <tr>
+      <td><a href="Klasifikacijos-%28Concept-schemes%29">Klasifikacijos</a></td>
+      <td>/concept-schemes/{title}#this</td>
+      <td>/concept-schemes/{title}</td>
+      <td><a href="http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this">http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this</a></td>
+    </tr>
+    <tr>
+      <td><a href="Klasifikacijos-%28Concept-schemes%29">Konceptai</a></td>
+      <td>/concepts/{scheme}/{id}#this</td>
+      <td>/concepts/{scheme}/{id}</td>
+      <td><a href="http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this">http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this</a></td>
     </tr>
   </tbody>
 </table>
