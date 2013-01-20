@@ -15,7 +15,8 @@
       <td>Tipas</td>
       <td>Type</td>
       <td><a href="http://www.w3.org/TR/rdf-schema/#ch_type">rdf:type</a></td>
-      <td><a href="http://www.w3.org/TR/vocab-org/#org:Post">org:Post</a></td>
+      <td><a href="http://www.w3.org/TR/vocab-org/#org:Post">org:Post</a><br/>
+        <a href="http://www.w3.org/TR/skos-reference/#Concept">skos:Concept</a></td>
       <td></td>
     </tr>
     <tr>
@@ -26,11 +27,11 @@
       <td></td>
     </tr>
     <tr>
-      <td>Pareigų odas</td>
-      <td>Identifier</td>
-      <td><a href="http://www.w3.org/TR/vocab-org/#org:identifier">org:identifier</a></td>
-      <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</a></td>
-      <td></td>
+      <td>Priklauso klasifikacijai</td>
+      <td>In concept scheme</td>
+      <td><a href="http://www.w3.org/TR/skos-reference/#inScheme">skos:inScheme</a></td>
+      <td>URI</td>
+      <td><a href="http://www.w3.org/TR/skos-reference/#ConceptScheme">skos:ConceptScheme</a></td>
     </tr>
     <tr>
       <td>Pareigos organizacijoje</td>
