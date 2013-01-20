@@ -25,7 +25,7 @@
       <td><a href="http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this">http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this</a></td>
     </tr>
     <tr>
-      <td>Būstinės</td>
+      <td><a href="https://github.com/pumba-lt/LTLOD/wiki/B%C5%ABstin%C4%97s-%28Sites%29">Būstinės</a></td>
       <td>/sites/{id}#this</td>
       <td>/sites/{id}</td>
       <td><a href="http://linkeddata.lt/sites/44%2F132016#this">http://linkeddata.lt/sites/44%2F132016#this</a></td>
