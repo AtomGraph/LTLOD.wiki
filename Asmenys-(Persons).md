@@ -58,8 +58,26 @@
       <td>URI</td>
       <td><a href="http://www.w3.org/TR/vocab-org/#org:Post">org:Post</a></td>
     </tr>
-
-
-
+    <tr>
+      <td>WWW svetainė</td>
+      <td>Homepage</td>
+      <td><a href="http://xmlns.com/foaf/spec/#term_homepage">foaf:homepage</a></td>
+      <td>URI</td>
+      <td><a href="http://xmlns.com/foaf/spec/#term_Document">foaf:Document</a></td>
+    </tr>
+    <tr>
+      <td>Atitinkantis puslapis</td>
+      <td>Is topic of</td>
+      <td><a href="http://xmlns.com/foaf/spec/#term_isPrimaryTopicOf">foaf:ifPrimaryTopicOf</a></td>
+      <td>URI</td>
+      <td><a href="http://xmlns.com/foaf/spec/#term_Document">foaf:Document</a></td>
+    </tr>
+    <tr>
+      <td>Tas pats resursas</td>
+      <td>Same resource as</td>
+      <td><a href="http://www.w3.org/TR/owl-ref/#sameAs-def">owl:sameAs</a></td>
+      <td>URI</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
