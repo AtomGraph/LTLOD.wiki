@@ -79,25 +79,19 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this&gt; a org:FormalOrganization ;
-	dct:title "Lietuvos Respublikos Vyriausybė"@lt, "Government of Lithuania"@en ;
-	foaf:homepage &lt;http://vyriausybe.lt&gt; ;
-	foaf:isPrimaryTopicOf &lt;organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97&gt; ;
-	owl:sameAs &lt;http://dbpedia.org/resource/Government_of_Lithuania&gt; .
+<pre><code>&lt;sites/44%2F132016#this&gt; a org:Site ;
+	dct:title "Seimo rūmai"@lt, "Seimas Palace"@en ;
+	dct:identifier "44/132016" ;
+	dbpedia-owl:location &lt;http://dbpedia.org/resource/Vilnius&gt; ;
+	dbpedia-owl:address "Gedimino pr. 53"^^xsd:string ;
+	dbpedia-owl:postalCode "LT-01109"^^xsd:string ;
+	foaf:homepage &lt;http://www3.lrs.lt/pls/inter/w5_show?p_r=4056&p_d=49134&p_k=1&gt; ;
+	foaf:isPrimaryTopicOf &lt;site/44%2F132016&gt; ;
+	owl:sameAs &lt;http://dbpedia.org/resource/Seimas_Palace&gt; .
 
-&lt;organizations/Lietuvos%20Respublikos%20Seimas#this&gt; a org:FormalOrganization ;
-	dct:title "Lietuvos Respublikos Seimas"@lt, "Seimas of the Republic of Lithuania"@en ;
-	org:identifier "188605295"^^xsd:string ;
-	org:hasRegisteredSite &lt;site/44%2F132016#this&gt; ;
-	foaf:homepage &lt;http://www.lrs.lt&gt; ;
-	foaf:isPrimaryTopicOf &lt;organizations/Lietuvos%20Respublikos%20Seimas&gt; ;
-	owl:sameAs &lt;http://dbpedia.org/resource/Seimas&gt; .
-
-&lt;organizations/Lietuvos%20Bankas#this&gt; a org:FormalOrganization ;
-	dct:title "Lietuvos Bankas"@lt, "Bank of Lithuania"@en ;
-	org:identifier "188607684"^^xsd:string ;
-	org:subOrganizationOf &lt;organizations/Lietuvos%20Respublikos%20Seimas#this&gt; ;
-	org:hasRegisteredSite &lt;site/10%2F122434#this&gt; ;
-	foaf:homepage &lt;http://www.lb.lt&gt; ;
-	foaf:isPrimaryTopicOf &lt;organizations/Lietuvos%20Bankas&gt; ;
-	owl:sameAs &lt;http://dbpedia.org/resource/Bank_of_Lithuania&gt; .</pre></code>
+&lt;sites/10%2F122434#this&gt; a org:Site ;
+	dct:identifier "10/122434" ;
+	dbpedia-owl:location &lt;http://dbpedia.org/resource/Vilnius&gt; ;
+	dbpedia-owl:address "Gedimino pr. 6"^^xsd:string ;
+	dbpedia-owl:postalCode "LT-01103"^^xsd:string ;
+	foaf:isPrimaryTopicOf &lt;site/10%2F122434&gt; .</pre></code>
