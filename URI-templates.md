@@ -31,7 +31,7 @@
       <td><a href="http://linkeddata.lt/sites/44%2F132016#this">http://linkeddata.lt/sites/44%2F132016#this</a></td>
     </tr>
     <tr>
-      <td><a href="Departamentai-%28departments%29">Departamentai</a></td>
+      <td><a href="Departamentai-%28Organizational-units%29">Departamentai</a></td>
       <td>/units/{title}#this</td>
       <td>/units/{title}</td>
       <td><a href="http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
