@@ -68,7 +68,7 @@
     <tr>
       <td>Atitinkantis puslapis</td>
       <td>Is topic of</td>
-      <td><a href="http://xmlns.com/foaf/spec/#term_isPrimaryTopicOf">foaf:ifPrimaryTopicOf</a></td>
+      <td><a href="http://xmlns.com/foaf/spec/#term_isPrimaryTopicOf">foaf:isPrimaryTopicOf</a></td>
       <td>URI</td>
       <td><a href="http://xmlns.com/foaf/spec/#term_Document">foaf:Document</a></td>
     </tr>
