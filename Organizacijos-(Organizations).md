@@ -1,5 +1,4 @@
-# Savybės
-
+## Savybės
 
 <table>
   <thead>
@@ -72,7 +71,7 @@
   </tbody>
 </table>
 
-# Pavyzdys (Turtle)
+## Pavyzdys (Turtle)
 
 <pre><code>&lt;organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this&gt; a org:FormalOrganization ;
 	dct:title "Lietuvos Respublikos Vyriausybė"@lt, "Government of Lithuania"@en ;
