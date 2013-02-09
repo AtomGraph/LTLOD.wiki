@@ -65,4 +65,9 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code></pre></code>
+<pre><code>&lt;business-entities/112021238#this&gt; a gr:BusinessEntity ;
+	gr:name "AB SEB bankas" ;
+	gr:taxID "112021238"^^xsd:string ;
+	gr:vatID "LT120212314"^^xsd:string ;
+	foaf:homepage &lt;http://www.seb.lt&gt; ;
+	foaf:isPrimaryTopicOf &lt;business-entities/112021238&gt; .</pre></code>
