@@ -65,10 +65,4 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;business-entity/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this&gt; a org:Post ;
-	dct:title "Lietuvos Respublikos Ministras Pirmininkas"@lt , "Prime Minister of Lithuania"@en ;
-	org:postIn &lt;organization/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this&gt; ;
-	org:role [ org:roleProperty org:headOf ] ;
-	foaf:homepage &lt;http://ministraspirmininkas.lt&gt; ;
-	foaf:isPrimaryTopicOf &lt;org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas&gt; ;
-	owl:sameAs &lt;http://dbpedia.org/resource/Prime_Minister_of_Lithuania&gt; .</pre></code>
+<pre><code></pre></code>
