@@ -65,9 +65,10 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;business-entities/112021238#this&gt; a gr:BusinessEntity ;
-	gr:name "AB SEB bankas" ;
-	gr:taxID "112021238"^^xsd:string ;
-	gr:vatID "LT120212314"^^xsd:string ;
-	foaf:homepage &lt;http://www.seb.lt&gt; ;
-	foaf:isPrimaryTopicOf &lt;business-entities/112021238&gt; .</pre></code>
+<pre><code>&lt;business-entity/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this&gt; a org:Post ;
+	dct:title "Lietuvos Respublikos Ministras Pirmininkas"@lt , "Prime Minister of Lithuania"@en ;
+	org:postIn &lt;organization/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this&gt; ;
+	org:role [ org:roleProperty org:headOf ] ;
+	foaf:homepage &lt;http://ministraspirmininkas.lt&gt; ;
+	foaf:isPrimaryTopicOf &lt;org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas&gt; ;
+	owl:sameAs &lt;http://dbpedia.org/resource/Prime_Minister_of_Lithuania&gt; .</pre></code>
