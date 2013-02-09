@@ -28,19 +28,19 @@
       <td><a href="B%C5%ABstin%C4%97s-%28Sites%29">Būstinės</a></td>
       <td>/org-sites/{id}#this</td>
       <td>/org-sites/{id}</td>
-      <td><a href="http://linkeddata.lt/org-sites/44%2F132016#this">http://linkeddata.lt/sites/44%2F132016#this</a></td>
+      <td><a href="http://linkeddata.lt/org-sites/44%2F132016#this">http://linkeddata.lt/org-sites/44%2F132016#this</a></td>
     </tr>
     <tr>
       <td><a href="Departamentai-%28Organizational-units%29">Departamentai</a></td>
       <td>/org-units/{title}#this</td>
       <td>/org-units/{title}</td>
-      <td><a href="http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
+      <td><a href="http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
     </tr>
     <tr>
       <td><a href="Pareigos-%28Posts%29">Pareigos</a></td>
       <td>/org-posts/{title}#this</td>
       <td>/org-posts/{title}</td>
-      <td><a href="http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
+      <td><a href="http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
     </tr>
     <tr>
       <td><a href="Klasifikacijos-%28Concept-schemes%29">Klasifikacijos</a></td>
