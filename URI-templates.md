@@ -38,9 +38,9 @@
     </tr>
     <tr>
       <td><a href="Pareigos-%28Posts%29">Pareigos</a></td>
-      <td>/posts/{title}#this</td>
-      <td>/posts/{title}</td>
-      <td><a href="http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
+      <td>/org-posts/{title}#this</td>
+      <td>/org-posts/{title}</td>
+      <td><a href="http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
     </tr>
     <tr>
       <td><a href="Klasifikacijos-%28Concept-schemes%29">Klasifikacijos</a></td>
