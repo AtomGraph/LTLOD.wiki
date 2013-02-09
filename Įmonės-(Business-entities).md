@@ -29,14 +29,14 @@
       <td>Įmonės (mokesčių mokėtojo) kodas</td>
       <td>Tax ID</td>
       <td><a href="http://www.heppnetz.de/ontologies/goodrelations/v1.html#taxID">gr:taxID</a></td>
-      <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</td>
+      <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</a></td>
       <td></td>
     </tr>
     <tr>
       <td>PVM mokėtojo kodas</td>
       <td>VAT ID</td>
       <td><a href="http://www.heppnetz.de/ontologies/goodrelations/v1.html#vatID">gr:vatID</a></td>
-      <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</td>
+      <td><a href="http://www.w3.org/TR/xmlschema-2/#string">xsd:string</a></td>
       <td></td>
     </tr>
     <tr>
