@@ -79,7 +79,7 @@
 
 ## Pavyzdys (Turtle)
 
-<pre><code>&lt;sites/44%2F132016#this&gt; a org:Site ;
+<pre><code>&lt;org-sites/44%2F132016#this&gt; a org:Site ;
 	dct:title "Seimo rūmai"@lt, "Seimas Palace"@en ;
 	dct:identifier "44/132016" ;
 	dbpedia-owl:location &lt;http://dbpedia.org/resource/Vilnius&gt; ;
@@ -89,7 +89,7 @@
 	foaf:isPrimaryTopicOf &lt;site/44%2F132016&gt; ;
 	owl:sameAs &lt;http://dbpedia.org/resource/Seimas_Palace&gt; .
 
-&lt;sites/10%2F122434#this&gt; a org:Site ;
+&lt;org-sites/10%2F122434#this&gt; a org:Site ;
 	dct:identifier "10/122434" ;
 	dbpedia-owl:location &lt;http://dbpedia.org/resource/Vilnius&gt; ;
 	dbpedia-owl:address "Gedimino pr. 6"^^xsd:string ;
