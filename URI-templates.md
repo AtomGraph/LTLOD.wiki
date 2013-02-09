@@ -32,9 +32,9 @@
     </tr>
     <tr>
       <td><a href="Departamentai-%28Organizational-units%29">Departamentai</a></td>
-      <td>/units/{title}#this</td>
-      <td>/units/{title}</td>
-      <td><a href="http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
+      <td>/org-units/{title}#this</td>
+      <td>/org-units/{title}</td>
+      <td><a href="http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
     </tr>
     <tr>
       <td><a href="Pareigos-%28Posts%29">Pareigos</a></td>
