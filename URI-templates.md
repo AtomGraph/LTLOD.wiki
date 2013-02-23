@@ -19,12 +19,6 @@
       <td><a href="http://linkeddata.lt/persons/Algirdas%20Butkevi%C4%8Dius#this">http://linkeddata.lt/persons/Algirdas%20Butkevi%C4%8Dius#this</a></td>
     </tr>
     <tr>
-      <td><a href="Organizacijos-%28Organizations%29">Organizacijos</a></td>
-      <td>/organizations/{title}#this</td>
-      <td>/organizations/{title}</td>
-      <td><a href="http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this">http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this</a></td>
-    </tr>
-    <tr>
       <td><a href="B%C5%ABstin%C4%97s-%28Sites%29">Būstinės</a></td>
       <td>/org-sites/{id}#this</td>
       <td>/org-sites/{id}</td>
@@ -35,6 +29,18 @@
       <td>/org-units/{title}#this</td>
       <td>/org-units/{title}</td>
       <td><a href="http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this">http://linkeddata.lt/org-units/LR%20Seimo%20Teis%C4%97s%20departamentas#this</a></td>
+    </tr>
+    <tr>
+      <td><a href="%C4%AEmon%C4%97s-%28Business-entities%29">Įmonės</a></td>
+      <td>/business-entities/{id}#this</td>
+      <td>/business-entities/{id}</td>
+      <td><a href="http://linkeddata.lt/business-entities/112021238#this">http://linkeddata.lt/business-entities/112021238#this</a></td>
+    </tr>
+    <tr>
+      <td><a href="Organizacijos-%28Organizations%29">Organizacijos</a></td>
+      <td>/organizations/{title}#this</td>
+      <td>/organizations/{title}</td>
+      <td><a href="http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this">http://linkeddata.lt/organizations/Lietuvos%20Respublikos%20Vyriausyb%C4%97#this</a></td>
     </tr>
     <tr>
       <td><a href="Pareigos-%28Posts%29">Pareigos</a></td>
@@ -56,6 +62,8 @@
     </tr>
   </tbody>
 </table>
+
+_Svarbu_: Reikia skirti informacinius resursus (dokumentus) nuo realių objektų ir konceptų, kurie nėra prieinami internete (ir identifikuojami su `#this` URI gale).
 
 ## Nuorodos
 
