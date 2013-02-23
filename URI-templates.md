@@ -37,6 +37,18 @@
       <td><a href="http://linkeddata.lt/business-entities/112021238#this">http://linkeddata.lt/business-entities/112021238#this</a></td>
     </tr>
     <tr>
+      <td><a href="Klasifikacijos-%28Concept-schemes%29">Klasifikacijos</a></td>
+      <td>/concept-schemes/{title}#this</td>
+      <td>/concept-schemes/{title}</td>
+      <td><a href="http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this">http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this</a></td>
+    </tr>
+    <tr>
+      <td><a href="Klasifikacijos-%28Concept-schemes%29">Konceptai</a></td>
+      <td>/concepts/{scheme}/{id}#this</td>
+      <td>/concepts/{scheme}/{id}</td>
+      <td><a href="http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this">http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this</a></td>
+    </tr>
+    <tr>
       <td><a href="Organizacijos-%28Organizations%29">Organizacijos</a></td>
       <td>/organizations/{title}#this</td>
       <td>/organizations/{title}</td>
@@ -49,16 +61,10 @@
       <td><a href="http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this">http://linkeddata.lt/org-posts/Lietuvos%20Respublikos%20Ministras%20Pirmininkas#this</a></td>
     </tr>
     <tr>
-      <td><a href="Klasifikacijos-%28Concept-schemes%29">Klasifikacijos</a></td>
-      <td>/concept-schemes/{title}#this</td>
-      <td>/concept-schemes/{title}</td>
-      <td><a href="http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this">http://linkeddata.lt/concept-schemes/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as#this</a></td>
-    </tr>
-    <tr>
-      <td><a href="Klasifikacijos-%28Concept-schemes%29">Konceptai</a></td>
-      <td>/concepts/{scheme}/{id}#this</td>
-      <td>/concepts/{scheme}/{id}</td>
-      <td><a href="http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this">http://linkeddata.lt/concepts/Turto%20deklaravimo%20pareigybi%C5%B3%20(prie%C5%BEas%C4%8Di%C5%B3)%20s%C4%85ra%C5%A1as/505#this</a></td>
+      <td><a href="">Viešieji pirkimai</a></td>
+      <td>/public-contracts/{id}#this</td>
+      <td>/public-contracts/{id}</td>
+      <td><a href="http://linkeddata.lt/public-contracts/#this">http://linkeddata.lt/public-contracts/#this</a></td>
     </tr>
   </tbody>
 </table>
