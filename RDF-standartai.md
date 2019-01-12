@@ -18,3 +18,6 @@ Duomenų rinkinių aprašams:
 
 # Versioning
 * [PROV](https://www.w3.org/TR/prov-overview/) versijų ir pakeitimų sekimui/registravimui
+
+# Linked Data
+* [LDT](https://atomgraph.github.io/Linked-Data-Templates/) Linked Data publikavimui
