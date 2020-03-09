@@ -18,7 +18,3 @@
 * [LTLOD pavyzdžiai (Turtle)](../blob/master/datasets/LTLOD%20examples.ttl)
 * [LTLOD ontologija (Turtle)](../blob/master/src/main/resources/lt/linkeddata/vocabulary/ltlod.ttl)
 * [Kiti](../tree/master/datasets)
-
-### Reikia konvertuoti į RDF
-
-* [Transparency International - Tyrimai ir analizės (XLS)](http://www.transparency.lt/new/index.php?option=com_content&task=blogsection&id=2&Itemid=9)
